@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有明海沿岸ヘルスケアネットワーク</title>
+<meta name="claude:search" content="一般社団法人有明海沿岸ヘルスケアネットワークのホームページ。ごあいさつ、法人概要、医療連携推進方針、参加施設、お問い合わせを1ページで読める。紺色の背景に白い文字、冒頭に有明海の朝日の絵がある。法人サイト、ランディングページ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* 設計：紺の一色世界に白文字。差し色は朝日の琥珀色だけ。1カラム・最大幅960pxで上から順に読む。 */
+:root{
+  color-scheme:dark;
+  --navy-deep:#132c5e; --navy:#1b3b76; --navy-panel:#274b90; --line:rgba(255,255,255,.24);
+  --text:#ffffff; --muted:#cbd6ea; --sun:#f5bd72;
+  --font:"BIZ UDPGothic","BIZ UDPゴシック","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--navy);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.9;letter-spacing:.02em;-webkit-text-size-adjust:100%}
+a{color:var(--text)}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+h1,h2,h3{text-wrap:balance;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.sec-title{display:flex;align-items:center;gap:14px;font-size:1.6rem;font-weight:700;padding-bottom:14px;margin-bottom:28px;border-bottom:2px solid var(--sun)}
+.sec-title::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 6px rgba(245,189,114,.18);flex:none}
+.prep{display:inline-block;padding:2px 14px;border:1px dashed rgba(255,255,255,.5);border-radius:999px;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:#132c5e;border-bottom:1px solid var(--line)}
+.top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:12px 0}
+.brand{font-weight:700;font-size:1.05rem;line-height:1.5;text-decoration:none}
+.brand small{display:block;font-weight:400;font-size:.8rem;color:var(--muted)}
+.top-tel{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font-size:.9rem;line-height:1.5}
+.top-tel b{font-size:1.15rem;font-variant-numeric:tabular-nums}
+.btn{display:inline-block;padding:9px 22px;border-radius:6px;background:var(--sun);color:#1a1405;font-weight:700;text-decoration:none}
+.btn:hover{background:#ffd08f}
+.nav{display:flex;flex-wrap:wrap;gap:4px 6px;padding:0 0 10px;margin:0;list-style:none}
+.nav a{display:block;padding:4px 14px;border-radius:6px;text-decoration:none;font-weight:500}
+.nav a:hover{background:rgba(255,255,255,.12)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <a class="brand" href="#top"><small>一般社団法人</small>有明海沿岸ヘルスケアネットワーク</a>
+      <div class="top-tel">
+        <span><b>0954-63-3275</b><br>（担当：織田病院事務管理部 宮﨑）</span>
+        <a class="btn" href="#contact">お問い合わせ</a>
+      </div>
+    </div>
+    <nav aria-label="ページ内メニュー">
+      <ul class="nav">
+        <li><a href="#greeting">ごあいさつ</a></li>
+        <li><a href="#about">法人概要</a></li>
+        <li><a href="#policy">医療連携推進方針</a></li>
+        <li><a href="#members">参加施設</a></li>
+        <li><a href="#documents">公開資料</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--navy-deep)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;padding:96px 20px 170px;max-width:960px;margin:0 auto}
+.hero-kicker{font-size:1.05rem;font-weight:500;letter-spacing:.2em;margin:0 0 6px}
+.hero h1{font-size:clamp(1.7rem,5.2vw,3rem);font-weight:700;line-height:1.45;letter-spacing:.04em;text-shadow:0 2px 14px rgba(8,19,41,.6)}
+.hero-area{margin:18px 0 0;color:var(--muted);font-size:1rem;text-shadow:0 1px 8px rgba(8,19,41,.8)}
+</style>
+<div class="hero" id="top">
+  <!-- 有明海の朝日（写真風の描画）：朝焼けの雲、水平線のもや、海面の光の道 -->
+  <svg viewBox="0 0 1200 520" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#132c5e"/><stop offset=".3" stop-color="#1c3d7a"/>
+        <stop offset=".58" stop-color="#335294"/><stop offset=".76" stop-color="#62609e"/>
+        <stop offset=".88" stop-color="#a5738e"/><stop offset=".96" stop-color="#e29c70"/>
+        <stop offset="1" stop-color="#f8c27a"/>
+      </linearGradient>
+      <radialGradient id="glow" cx="860" cy="398" r="460" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fff4d8" stop-opacity=".95"/><stop offset=".05" stop-color="#ffd791" stop-opacity=".8"/>
+        <stop offset=".18" stop-color="#f6a25a" stop-opacity=".42"/><stop offset=".45" stop-color="#d8705a" stop-opacity=".13"/>
+        <stop offset="1" stop-color="#d8705a" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="sea" x1="0" y1="400" x2="0" y2="520" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#b07c80"/><stop offset=".08" stop-color="#6c5c8e"/>
+        <stop offset=".3" stop-color="#2d4a8a"/><stop offset="1" stop-color="#173468"/>
+      </linearGradient>
+      <linearGradient id="path" x1="0" y1="400" x2="0" y2="520" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fff0c8" stop-opacity=".95"/><stop offset=".35" stop-color="#ffc77a" stop-opacity=".5"/>
+        <stop offset="1" stop-color="#f29a55" stop-opacity=".05"/>
+      </linearGradient>
+      <linearGradient id="cloudFade" x1="0" y1="120" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".45" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset=".9" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+      </linearGradient>
+      <mask id="cloudMask"><rect y="120" width="1200" height="280" fill="url(#cloudFade)"/></mask>
+      <radialGradient id="vig" cx="600" cy="300" r="760" gradientUnits="userSpaceOnUse">
+        <stop offset=".55" stop-color="#0a1a3c" stop-opacity="0"/><stop offset="1" stop-color="#0a1a3c" stop-opacity=".3"/>
+      </radialGradient>
+      <!-- 朝焼けに染まる雲 -->
+      <filter id="cloudWarm" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.0032 0.021" numOctaves="5" seed="11"/>
+        <feColorMatrix values="0 0 0 0 .98  0 0 0 0 .66  0 0 0 0 .5  3.2 0 0 0 -1.62"/>
+        <feGaussianBlur stdDeviation="1.4"/>
+      </filter>
+      <!-- 手前の暗い雲 -->
+      <filter id="cloudDark" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.0026 0.016" numOctaves="5" seed="4"/>
+        <feColorMatrix values="0 0 0 0 .17  0 0 0 0 .24  0 0 0 0 .47  3.4 0 0 0 -1.85"/>
+        <feGaussianBlur stdDeviation="2"/>
+      </filter>
+      <filter id="sunBlur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+      <filter id="haze" x="-10%" y="-200%" width="120%" height="500%"><feGaussianBlur stdDeviation="9"/></filter>
+      <filter id="soft"><feGaussianBlur stdDeviation=".7"/></filter>
+      <filter id="soft2"><feGaussianBlur stdDeviation="1.6"/></filter>
+      <!-- 海面のゆらぎ：光の道を細かな横のさざ波にくずす -->
+      <filter id="shimmer" x="-40%" y="-5%" width="180%" height="110%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.33" numOctaves="3" seed="3" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G"/>
+        <feGaussianBlur stdDeviation=".8"/>
+      </filter>
+      <filter id="ripple" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.005 0.26" numOctaves="4" seed="8"/>
+        <feColorMatrix values="0 0 0 0 1  0 0 0 0 .8  0 0 0 0 .68  2.6 0 0 0 -1.38"/>
+      </filter>
+      <linearGradient id="rippleFade" x1="0" y1="400" x2="0" y2="520" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+      </linearGradient>
+      <mask id="rippleMask"><rect y="400" width="1200" height="120" fill="url(#rippleFade)"/></mask>
+      <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="2"/>
+        <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .07 0"/>
+      </filter>
+      <clipPath id="above"><rect width="1200" height="400"/></clipPath>
+    </defs>
+    <rect width="1200" height="401" fill="url(#sky)"/>
+    <g clip-path="url(#above)">
+      <rect width="1200" height="400" fill="url(#glow)"/>
+      <g mask="url(#cloudMask)">
+        <rect y="120" width="1200" height="280" filter="url(#cloudWarm)" opacity=".8"/>
+        <rect y="120" width="1200" height="280" filter="url(#cloudDark)" opacity=".85"/>
+      </g>
+      <circle cx="860" cy="398" r="30" fill="#ffe9b8" filter="url(#sunBlur)"/>
+      <circle cx="860" cy="398" r="19" fill="#fffaf0" filter="url(#soft)"/>
+      <!-- 水平線のもや -->
+      <rect x="-50" y="384" width="1300" height="20" fill="#f0a878" opacity=".4" filter="url(#haze)"/>
+      <!-- 対岸の山なみ（遠景・近景） -->
+      <path d="M0 400V372C60 366 110 350 170 356S270 330 330 338 430 352 500 366 620 384 760 400z" fill="#5e5688" opacity=".7" filter="url(#soft2)"/>
+      <path d="M1200 400V374C1150 364 1110 360 1060 364S980 372 930 384 890 396 880 400z" fill="#5e5688" opacity=".7" filter="url(#soft2)"/>
+      <path d="M0 400V389C50 384 90 380 140 383S230 372 280 378 380 384 430 390 500 397 540 400z" fill="#1d2c60" filter="url(#soft)"/>
+      <path d="M1200 400V390C1170 384 1140 383 1100 386S1040 390 1000 400z" fill="#1d2c60" filter="url(#soft)"/>
+    </g>
+    <rect y="400" width="1200" height="120" fill="url(#sea)"/>
+    <g mask="url(#rippleMask)"><rect y="400" width="1200" height="120" filter="url(#ripple)" opacity=".5"/></g>
+    <polygon points="848,400 872,400 925,520 795,520" fill="url(#path)" filter="url(#shimmer)"/>
+    <rect x="-50" y="396" width="1300" height="8" fill="#ffc98c" opacity=".35" filter="url(#haze)"/>
+    <rect width="1200" height="520" fill="url(#vig)"/>
+    <rect width="1200" height="520" filter="url(#grain)"/>
+  </svg>
+  <div class="hero-in">
+    <p class="hero-kicker">一般社団法人</p>
+    <h1>有明海沿岸<wbr>ヘルスケア<wbr>ネットワーク</h1>
+    <p class="hero-area">佐賀県 鹿島市・嬉野市・白石町・太良町</p>
+  </div>
+</div>
+
+<main>
+
+<style>
+.greeting p{margin:0 0 1em;max-width:40em}
+.sign{margin-top:28px;font-weight:500}
+.sign b{font-size:1.2rem;margin-left:.6em;letter-spacing:.15em}
+</style>
+<section id="greeting" class="greeting">
+  <div class="wrap">
+    <h2 class="sec-title">ごあいさつ</h2>
+    <p><span class="prep">準備中</span></p>
+    <p class="sign">代表理事<b>織田 正道</b></p>
+  </div>
+</section>
+
+<style>
+.info{margin:0;display:grid;grid-template-columns:11em 1fr;border-top:1px solid var(--line)}
+.info dt,.info dd{margin:0;padding:16px 8px;border-bottom:1px solid var(--line)}
+.info dt{font-weight:700;color:var(--muted)}
+.info a{word-break:break-all}
+.map{margin-top:32px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--navy-panel)}
+.map iframe{display:block;width:100%;height:380px;border:0}
+.map-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:14px 18px}
+.map-foot p{margin:0;font-size:.95rem}
+@media (max-width:560px){.info{grid-template-columns:1fr}.info dt{padding-bottom:0;border-bottom:0}.info dd{padding-top:4px}}
+</style>
+<section id="about">
+  <div class="wrap">
+    <h2 class="sec-title">法人概要</h2>
+    <dl class="info">
+      <dt>名称</dt><dd>一般社団法人 有明海沿岸ヘルスケアネットワーク</dd>
+      <dt>沿革</dt><dd><span class="prep">準備中</span></dd>
+      <dt>事務所所在地</dt><dd>佐賀県鹿島市大字高津原4306</dd>
+      <dt>代表理事</dt><dd>織田 正道</dd>
+      <dt>連絡先</dt>
+      <dd>TEL <a href="tel:0954633275">0954-63-3275</a>（担当：織田病院事務管理部 宮﨑）<br>
+          Mail <a href="mailto:kmiyazaki@yuai-hc.jp">kmiyazaki@yuai-hc.jp</a></dd>
+    </dl>
+    <div class="map">
+      <iframe id="gmap" title="織田病院の地図（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+        src="https://www.google.com/maps?q=%E7%B9%94%E7%94%B0%E7%97%85%E9%99%A2%20%E4%BD%90%E8%B3%80%E7%9C%8C%E9%B9%BF%E5%B3%B6%E5%B8%82%E5%A4%A7%E5%AD%97%E9%AB%98%E6%B4%A5%E5%8E%9F4306&z=16&hl=ja&output=embed"></iframe>
+      <div class="map-foot">
+        <p>織田病院（佐賀県鹿島市大字高津原4306）</p>
+        <a class="btn" href="https://www.google.com/maps/place/%E7%B9%94%E7%94%B0%E7%97%85%E9%99%A2/@33.1114025,130.0929441,17z/data=!4m6!3m5!1s0x354025a2e2f53b09:0xe65b933e490960ed!8m2!3d33.111398!4d130.095519!16s%2Fg%2F1tk60wjp?hl=ja" target="_blank" rel="noopener">Googleマップで開く</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.policy-block{padding:22px 0;border-bottom:1px solid var(--line)}
+.policy-block:first-of-type{padding-top:0}
+.policy-block:last-of-type{border-bottom:0;padding-bottom:0}
+.policy-block h3{font-size:1.12rem;font-weight:700;margin-bottom:10px}
+.policy-block p{margin:0}
+.area{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.area li{padding:6px 18px;border-radius:6px;background:var(--navy-panel);border:1px solid var(--line);font-weight:500}
+</style>
+<section id="policy">
+  <div class="wrap">
+    <h2 class="sec-title">医療連携推進方針</h2>
+    <div class="policy-block">
+      <h3>【地域連携推進区域】</h3>
+      <ul class="area">
+        <li>佐賀県鹿島市</li><li>嬉野市</li><li>杵島郡白石町</li><li>藤津郡太良町</li>
+      </ul>
+    </div>
+    <div class="policy-block"><h3>【理念】</h3><p><span class="prep">準備中</span></p></div>
+    <div class="policy-block"><h3>【運営方針】</h3><p><span class="prep">準備中</span></p></div>
+    <div class="policy-block"><h3>【病院等相互間の機能の分担及び業務の連携に関する事項及びその目標】</h3><p><span class="prep">準備中</span></p></div>
+    <div class="policy-block"><h3>【介護事業その他地域包括ケアの推進に資する業務に関する事項】</h3><p><span class="prep">準備中</span></p></div>
+  </div>
+</section>
+
+<style>
+.members{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;padding:0;margin:0;list-style:none}
+.members li{padding:16px 18px;background:var(--navy-panel);border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:6px;font-weight:700;line-height:1.6}
+.note{margin:22px 0 0;color:var(--muted);font-size:.95rem}
+</style>
+<section id="members">
+  <div class="wrap">
+    <h2 class="sec-title">参加施設</h2>
+    <ul class="members">
+      <li>社会医療法人祐愛会</li>
+      <li>医療法人犬塚病院</li>
+      <li>緒方医院</li>
+      <li>中村医院</li>
+      <li>西岡内科クリニック</li>
+      <li>医療法人誠晴曾</li>
+      <li>医療法人社団別府整形外科</li>
+      <li>医療法人文斎会</li>
+      <li>医療法人EMU</li>
+      <li>医療法人社団 森田医院</li>
+      <li>医療法人芳山堂</li>
+      <li>医療法人 わしざき耳鼻咽喉科</li>
+    </ul>
+    <p class="note">各法人の施設一覧：<span class="prep">準備中</span></p>
+  </div>
+</section>
+
+<style>
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;padding:0;margin:0;list-style:none}
+.docs li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border:1px solid var(--line);border-radius:6px}
+</style>
+<section id="documents">
+  <div class="wrap">
+    <h2 class="sec-title">公開資料</h2>
+    <ul class="docs">
+      <li>決算資料<span class="prep">準備中</span></li>
+      <li>評議会議事録<span class="prep">準備中</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact-box{padding:28px 24px;background:var(--navy-panel);border:1px solid var(--line);border-radius:10px}
+.contact-box p{margin:0}
+.contact-tel{font-size:clamp(1.6rem,6vw,2.2rem);font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums}
+.contact-tel a{text-decoration:none}
+.contact-mail{margin-top:10px!important}
+.contact-mail a{word-break:break-all}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <h2 class="sec-title">お問い合わせ</h2>
+    <div class="contact-box">
+      <p class="contact-tel">TEL <a href="tel:0954633275">0954-63-3275</a></p>
+      <p>担当：織田病院事務管理部 宮﨑</p>
+      <p class="contact-mail">Mail <a href="mailto:kmiyazaki@yuai-hc.jp">kmiyazaki@yuai-hc.jp</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<style>
+footer{padding:28px 0 40px;border-top:1px solid var(--line);background:var(--navy-deep);text-align:center;font-size:.85rem;color:var(--muted)}
+footer p{margin:0}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Copyright&copy; 一般社団法人 有明海沿岸ヘルスケアネットワーク All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+// 地図の埋め込みが表示できない環境では、枠を外して住所と「Googleマップで開く」だけを残す
+document.addEventListener('securitypolicyviolation', function (e) {
+  if (/frame-src|child-src|default-src/.test(e.violatedDirective) && /google/.test(e.blockedURI || '')) {
+    var m = document.getElementById('gmap');
+    if (m) m.remove();
+  }
+});
+</script>
+</body>
+</html>
